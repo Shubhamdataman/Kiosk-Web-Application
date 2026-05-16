@@ -1,0 +1,117 @@
+import { useLocation, useNavigate } from "react-router-dom";
+import { useEffect } from "react";
+import { Backdrop, CircularProgress, Paper } from "@mui/material";
+
+const DonationReceipt = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const printData = location.state?.receiptData;
+
+  useEffect(() => {
+    if (printData) {
+      const iframe = document.createElement("iframe");
+      iframe.style.display = "none";
+      document.body.appendChild(iframe);
+
+      const content = `
+        <!DOCTYPE html>
+        <html>
+          <head>
+            <style>
+              body { font-family: Arial; padding: 10px; }
+              @page { size: auto; margin: 0; }
+            </style>
+          </head>
+          <body>
+            ${generateReceiptContent(printData)}
+            <script>
+              window.onload = function() {
+                setTimeout(() => {
+                  window.print();
+                }, 1000);
+
+                window.onafterprint = function() {
+                  setTimeout(() => {
+                    window.parent.postMessage('printComplete', '*');
+                  }, 500);
+                };
+
+                setTimeout(() => {
+                  window.parent.postMessage('printComplete', '*');
+                }, 10000);
+              };
+            </script>
+          </body>
+        </html>
+      `;
+
+      iframe.contentDocument?.open();
+      iframe.contentDocument?.write(content);
+      iframe.contentDocument?.close();
+
+      const handler = (e) => {
+       
+        if (e.data === "printComplete") {
+          document.body.removeChild(iframe);
+          window.removeEventListener("message", handler);
+          navigate("/");
+        }
+      };
+      window.addEventListener("message", handler);
+    } else {
+      navigate("/");
+    }
+  }, [printData, navigate]);
+
+  return (
+    <Paper
+      elevation={5}
+      sx={{
+        p: 4,
+        paddingTop: "10px",
+        borderRadius: 5,
+        background: "rgba(255,255,255,0.5)",
+        display: "inline-table",
+        height: "max-content",
+        width: "614px",
+      }}
+    >
+      <Backdrop open={true} sx={{ color: "#000", zIndex: 10 }}>
+        <CircularProgress color="inherit" size="8rem" />
+      </Backdrop>
+    </Paper>
+  );
+};
+
+const generateReceiptContent = (data) => {
+  const formatAmount = (amt) => Number(amt || 0).toFixed(2);
+
+  const formatDateTime = (input) => {
+    const [datePart, timePart, meridian] = input.split(/[\s:]+/); // ["11/Apr/2025", "03", "59", "pm"]
+    const [day, month, year] = datePart.split("/");
+    let hour = parseInt(timePart, 10);
+    const minute = input.split(/[\s:]+/)[2];
+    const mer = input.split(" ")[2];
+
+    if (mer?.toLowerCase() === "pm" && hour < 12) hour += 12;
+    if (mer?.toLowerCase() === "am" && hour === 12) hour = 0;
+
+    return `${day}-${month}-${year} ${String(hour).padStart(2, "0")}:${minute}`;
+  };
+
+  return `
+    <div class="receipt" style="font-family: Arial, sans-serif; max-width: 600px; margin: auto;">
+      <h2 style="text-align: center; margin-bottom: 20px;">Donation Receipt</h2>
+
+      <div style="margin-bottom: 10px;"><strong>Date & Time:</strong> ${formatDateTime(data["Date & Time"])}</div>
+      <div style="margin-bottom: 10px;"><strong>Donor:</strong> ${data["Donor"] || "--"}</div>
+      <div style="margin-bottom: 10px;"><strong>Mobile:</strong> ${data["Mobile"]}</div>
+      <div style="margin-bottom: 10px;"><strong>Amount:</strong> ₹${formatAmount(data["Amount"])}</div>
+      <div style="margin-bottom: 20px;"><strong>Transaction Id:</strong> ${data["Transaction Id"]}</div>
+
+      <div style="text-align: right; font-size: 0.6em; font-weight: 300;">A Dataman Software</div>
+    </div>
+  `;
+};
+
+export default DonationReceipt;

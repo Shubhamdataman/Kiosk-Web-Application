@@ -1,0 +1,102 @@
+{
+    "dashboardHeader": {
+      "title": "What do you want to do?"
+    },
+    "dashboardContent": {
+      "card1": {
+          "title": "Donation",
+          "subTitle": "According to your Faith",
+          "summary":" Your contribution helps preserve our sacred heritage"
+        },
+        "card2": {
+          "title": "Puja Booking",
+          "subTitle": "According to your Time",
+          "summary":""
+        },
+        "card3": {
+          "title": "Queue Booking",
+          "subTitle": "According to your Family",
+          "summary":"Your booking not only secures your visit but also supports the preservation of our cultural legacy."
+        },
+        "card4": {
+          "title": "Prasad Booking",
+          "subTitle": "Sacred Offering From Temple",
+          "summary":""
+        },
+        "card5": {
+          "title": "Trustee Darshan",
+          "subTitle": "Avoiding long queues",
+          "summary":""
+        },
+        "card6": {
+          "title": "Safe Deposit Box",
+          "subTitle": "Short-term storage for pilgrims",
+          "summary":"Peace of mind begins here—reserve your safe deposit with confidence."
+        }
+      },
+    "deposit": {
+      "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "item":{
+        "label": "Number of Items",
+        "placeholder":"Enter No. of Items"
+      },
+      "desc":{
+        "label": "Item Description",
+        "placeholder":"Describe your items (eg.,2 Mobiles,2 Shoes)"
+      },
+      "button":"Confirm Booking"
+    },
+    "queue":{
+       "date":"Date",
+       "time":"Time",
+       "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "item":{
+        "label": "Number of Persons",
+        "placeholder":"Enter No. of Persons"
+      },
+      "button":"Confirm Booking"
+
+    },
+    "donation":{
+      "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "amount":{
+        "label":"Amount",
+        "placeholder":"Enter Amount"
+      },
+     "name":{
+     "label":"Name",
+        "placeholder":"Enter Your Name"
+     },
+     "pan":{
+     "label":"PAN Number",
+        "placeholder":"Enter PAN No.."
+     },
+     "address1":{
+     "label":"Address",
+        "placeholder":"Enter Address"
+     },
+     "address2":{
+     "label":"Address2",
+        "placeholder":"Enter Address"
+     },
+     "country":"Select a Country",
+     "state":"Select a State",
+     "district":"Select  District",
+     "pincode":{
+      "label":"Pincode",
+      "placeholder":"Enter Pincode"
+     },
+      
+      "button":"Pay Now"
+    }
+  }
+  

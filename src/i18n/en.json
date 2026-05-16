@@ -1,0 +1,195 @@
+{
+    "dashboardHeader": {
+      "title": "What do you want to do?"
+    },
+    "limit":{
+          "title":"Max",
+          "title1":"persons allowed"
+    },
+    "mainModal": {
+      "title": "Scan to Proceed",
+      "title1":"Are you sure you want to Cancel Payment?",
+      "btn1":"Okay",
+      "btn2":"Cancel",
+      "title2":"HomePage"
+    },
+    "dashboardContent": {
+      "card1": {
+          "title": "Donation",
+          "subTitle": "According to your Faith",
+          "summary":" Your contribution helps preserve our sacred heritage"
+        },
+        "card2": {
+          "title": "Puja Booking",
+          "subTitle": "According to your Time",
+          "summary":"Book Your Puja with Peace and Devotion"
+        },
+        "card3": {
+          "title": "Queue Booking",
+          "subTitle": "According to your Family",
+          "summary":"Your booking not only secures your visit but also supports the preservation of our cultural legacy."
+        },
+        "card4": {
+          "title": "Prasad Booking",
+          "subTitle": "The sweet offering of devotion.",
+          "summary":"Seamless bookings for a divine experience—reserve your prasad with ease and embrace the blessings."
+        },
+        "card5": {
+          "title": "Trustee Darshan",
+          "subTitle": "Avoiding long queues",
+          "summary":"Reserve a special darshan slot for trustees"
+        },
+        "card6": {
+          "title": "Safe Deposit Box",
+          "subTitle": "Short-term storage for pilgrims",
+          "summary":"Peace of mind begins here—reserve your safe deposit with confidence."
+        }
+      },
+    "deposit": {
+      "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "item":{
+        "label": "Number of Items",
+        "placeholder":"Enter No. of Items"
+      },
+      "desc":{
+        "label": "Item Description",
+        "placeholder":"Describe your items (eg.,2 Mobiles,2 Shoes)"
+      },
+      "button":"Confirm Booking"
+    },
+    "queue":{
+       "date":"Date",
+       "time":"Time",
+       "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "item":{
+        "label": "Number of Persons",
+        "placeholder":"Enter No. of Persons"
+      },
+      "button":"Confirm Booking"
+
+    },
+    "donation":{
+      "mobileNum":{
+        "label": "Mobile Number",
+        "placeholder":"Enter Mobile No.."
+      },
+      "amount":{
+        "label":"Amount",
+        "placeholder":"Enter Amount"
+      },
+     "name":{
+     "label":"Name",
+        "placeholder":"Enter Your Name"
+     },
+     "pan":{
+     "label":"PAN Number",
+        "placeholder":"Enter PAN No.."
+     },
+     "address1":{
+     "label":"Address",
+        "placeholder":"Enter Address"
+     },
+     "address2":{
+     "label":"Address2",
+        "placeholder":"Enter Address"
+     },
+     "country":"Select a Country",
+     "state":"Select a State",
+     "district":"Select  District",
+     "pincode":{
+      "label":"Pincode",
+      "placeholder":"Enter Pincode"
+     },
+      
+      "button":"Pay Now"
+    },
+    "puja":{
+      "pujaType":{
+        "label": "Select Puja",
+        "placeholder":"Select Puja Type"
+      },
+      "pujaDate":{
+        "label": "Select Booking Date"
+      },
+      "name":{
+          "label":"Name",
+          "placeholder":"Enter Your Name"
+      },
+      "gender":{
+       "label":"Gender",
+       "placeholder":"Gender"
+    },
+    "address":{
+      "label":"Address",
+       "placeholder":"Enter Address"
+    },
+    "country":{
+      "label":"Country"
+    },
+    "state":{
+      "label":"Select a state"
+    },
+    "district":{
+     "label":"Select a District"
+    },
+    "mobile":{
+       "label":"Mobile Number",
+       "placeholder":"Enter Mobile No.."
+     },
+     "noOfPer":{
+    "label":"Number of Persons",
+    "placeholder":"Enter No. of Persons"
+    },
+    "amount":{
+      "label":"Amount"
+    },
+    "button":{
+      "label":"Confirm Booking" 
+    }
+
+
+  },
+  "prasad":{
+    "list":{
+      "header":"Prasad List"
+    },
+    "name":{
+      "label":" Your Name",
+      "placeholder":"Enter Your Name"
+    },
+    "mobile":{
+       "label":"Mobile Number",
+      "placeholder":"Enter Mobile Number"
+    },
+    "amount":{
+      "label":"Total Amount"
+    },
+    "table":{
+      "label1":"S.No",
+      "label2":"Prasad Name",
+      "label3":"Price",
+      "label4":"Quantity",
+      "button":"Buy Now"
+    },
+    "modal":{
+      "header":"Prasad Summary",
+      "label1":"Prasad",
+      "label2":"Rate",
+      "label3":"Quantity",
+      "label4":"Amount",
+      "final":"Total:",
+      "button":"Pay Now"
+    }
+
+    
+
+  }
+  
+  }
+ 

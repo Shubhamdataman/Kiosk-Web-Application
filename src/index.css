@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: "Rubik", sans-serif;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+.dm-himmu .MuiDialog-paper {
+  background-color: transparent !important;
+  max-width: initial !important;
+  width: auto !important;
+}
+.dm-order {
+  position: relative;
+  overflow: visible !important;
+}
+.dm-order:after {
+  background: linear-gradient(
+      -135deg,
+      #ffffff 16px,
+      #b2b2b2 18px,
+      transparent 0
+    ),
+    linear-gradient(135deg, #ffffff 16px, #b2b2b2 18px, transparent 0);
+  background-size: 20px 30px;
+  background-position: left top;
+  bottom: -14px;
+  background-repeat: repeat-x;
+  content: " ";
+  display: block;
+  height: 22px;
+  width: 100%;
+  position: absolute;
+  z-index: 0;
+  left: 0;
+}
+.dm-order::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: -20px; /* Pulls the circle out of the div */
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(
+    90deg,
+    rgb(241 238 239) 50%,
+    rgba(255, 255, 255, 0) 50%
+  );
+  border-radius: 50%;
+  z-index: 1;
+}
+.dm-order-top::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: -20px; /* Pulls the circle out of the div */
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(
+    270deg,
+    rgb(241 238 239) 50%,
+    rgba(255, 255, 255, 0) 50%
+  );
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.MuiMenu-root .MuiMenu-paper {
+  top: 109px !important;
+  left: calc(100% - 174px) !important;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.MuiPickersLayout-contentWrapper::before {
+  content: "\25C9 Available";
+  position: absolute;
+  bottom: 7px;
+  left: -120px;
+  color: rgb(26, 159, 26);
+  text-align: center;
+  right: 0;
+}
+.MuiPickersLayout-contentWrapper::after {
+  content: "\25C9 Not Available";
+  position: absolute;
+  bottom: 7px;
+  left: 120px;
+  color: rgb(243, 19, 19);
+  text-align: center;
+  right: 0;
+}
+.dm-minus-icon-style path {
+  d: path("M 19 14 H 5 v -3 h 14 Z") !important;
+}
+
+.dm-plus-icon-style path {
+  d: path(
+    "M 19 13 h -5 v 6 h -3 v -6 H 5 v -3 h 6 V 4 h 3 v 6 h 6 Z"
+  ) !important;
+}

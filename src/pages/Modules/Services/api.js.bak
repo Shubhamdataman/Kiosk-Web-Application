@@ -1,0 +1,44 @@
+import axios from "axios";
+import showToast from "../../../shared/toastConfig";
+// import { showToast } from '@dataman-erp/shared';
+
+const apiUrl = "http://192.168.6.45:8080/api/v1/";
+const handleRequest = async (request) => {
+  try {
+    const response = await request;
+    if (response?.status === 200) {
+      if (response?.message) {
+        // showToast(message);
+      }
+      return response.data;
+    }
+  } catch (error) {
+    console.error("API Error:", error);
+    // showToast("error", "Error ");
+    return null;
+  }
+};
+
+export const getCompanies = (token, payload) =>
+  handleRequest(
+    axios.post(apiUrl + `get-companys`, payload, {
+      headers: {
+        Authorization: token,
+      },
+    })
+  );
+
+export const getSites = (token, payload) =>
+  handleRequest(
+    axios.post(apiUrl + `get-sites`, payload, {
+      headers: {
+        Authorization: token,
+      },
+    })
+  );
+export const getCountries = () =>
+  handleRequest(axios.get(apiUrl + "countries"));
+export const getStates = () => handleRequest(axios.get(apiUrl + "states"));
+export const getPujaList = () =>
+  handleRequest(axios.get(apiUrl + "get-pooja-list"));
+export const getGenders = () => handleRequest(axios.get(apiUrl + "get-gender"));
